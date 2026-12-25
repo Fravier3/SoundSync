@@ -1,0 +1,17 @@
+{
+  "name": "soundsync",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "peerjs": "^1.5.5",
+    "vite": "^8.4.6"
+  }
+}

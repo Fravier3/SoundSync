@@ -1,0 +1,3 @@
+# SoundSync · 25 de diciembre de 2026
+Prueba de salidas mediante HTMLMediaElement, reproductor local, transferencia PeerJS y arranque por reloj. Se consultó GoogleChrome/modern-web-guidance y se aplicó detección de capacidades con alternativas.
+Chromium en pruebas locales con dos salidas simuladas, caché offline y anchos de 320 a 1024. Pendiente comprobar Safari, Android, Windows y las JBL reales. En el entorno aislado PeerServer local intercambió ofertas pero no se observó una ruta ICE utilizable. No se verificó la transferencia entre equipos físicos ni el servicio remoto. Queda por verificar actualización con pestañas activas y reversión.

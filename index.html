@@ -1,0 +1,22 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f4f3fa"><link rel="manifest" href="./app.webmanifest"><link rel="apple-touch-icon" href="./icon.png"><title>SoundSync</title>  <script type="module" crossorigin src="./assets/index-CWp7QCv6.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BLVxZ1th.css">
+</head><body>
+<header><img src="./icon.svg" width="36" alt="">SoundSync <small id="status">Salida del sistema</small></header>
+<main><div><section id="player">
+<div class="line"><b id="kind">PRUEBA DE AUDIO</b><button id="load">＋ Música</button></div>
+<div id="wave" aria-hidden="true"></div>
+<h2 id="title">Pulsos de sincronización</h2>
+<input type="range" aria-label="Posición" id="seek" min="0" value="0" max="12" step=".01"><div class="line"><span id="time">0:00</span><span id="end">0:12</span></div>
+<div class="controls"><button id="prev" aria-label="Anterior">|◀</button><button id="play" aria-label="Reproducir">▶</button><button id="next" aria-label="Siguiente">▶|</button></div></section>
+<input hidden type="file" id="files" multiple accept="audio/*,.m4a,.mp3,.wav"><p id="msg" role="status">Añade canciones desde Archivos o prueba con los pulsos. Empieza con el volumen bajo.</p><select hidden id="list" aria-label="Lista de canciones"></select></div>
+<div><nav><button id="one" class="on">Un celular</button><button id="two">Dos dispositivos</button></nav>
+<section id="local"><h3>Salidas de audio</h3><p>Conecta la Clip 4 y la Go 3 en Ajustes → Bluetooth. Luego revisa qué salidas ofrece el navegador.</p>
+<button class="primary" id="scan">Buscar salidas</button>
+<p id="info" role="status"></p>
+<div id="routes" hidden></div>
+<details><summary>¿Solo aparece una?</summary><p>Si iOS solo ofrece una salida, usa Dos dispositivos y conecta una JBL a cada equipo. El permiso de micrófono opcional permite consultar los nombres. Se cierra de inmediato sin grabar.</p><button id="permission">Consultar con permiso de micrófono</button></details></section>
+<section id="remote" hidden><h3>Una JBL por equipo</h3><p>Conecta la Clip 4 al celular y la Go 3 al iPad. Mantén ambas pantallas encendidas y en la misma red wifi. Crea la sala en el celular.</p>
+<button id="host" class="primary">Crear sala</button><div class="line"><input id="code" placeholder="Código de sala" aria-label="Código de sala" maxlength="10"><button id="join">Unirme</button></div>
+<p id="room" role="status"></p><button hidden id="enable">Activar audio aquí</button><button hidden id="leave">Salir de la sala</button><p>PeerJS usa internet para enlazar los equipos. La canción se copia al equipo que tenga el código. Compártelo solo con tu iPad. Máximo 40 MB por pista.</p><details><summary>Sin sala · Inicio por reloj</summary><p>Sal de la sala y abre la misma pista en ambos equipos. Activa la hora automática. Pulsa el botón en los dos antes de la misma hora indicada. Déjalos en primer plano. El ajuste depende de la precisión de ambos relojes.</p><button id="timed">Programar inicio</button><p id="count"></p><button id="minus">−20 ms</button> <button id="plus">+20 ms</button><p>Si esta bocina se oye tarde, usa +20 ms para adelantarla.</p></details></section>
+<section id="tune" hidden><div class="line"><strong>Ajustar desfase</strong><output id="ms"></output></div><input id="delay" type="range" aria-label="Desfase" min="-500" max="500" step="10" value="0"><p>Hacia la derecha retrasas la segunda salida. Ajusta hasta oír un solo pulso.</p><button id="reset">Restablecer</button></section>
+<details><summary>Diagnóstico y ayuda</summary><p id="diag"></p><p>Solo reproduce archivos que selecciones aquí. Spotify y Apple Music no se pueden redirigir desde esta página. En iPhone usa los botones físicos para el volumen. Para instalar, abre Compartir → Añadir a pantalla de inicio.</p><pre id="log"></pre></details></div></main></html>
